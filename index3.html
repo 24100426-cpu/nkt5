@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dự án cuối kỳ CSS3 – Trang web của tôi</title>
+  <style>
+    /* Liên kết "Chuyển đến nội dung chính" */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      top: 10px;
+    }
+
+    /* Thanh điều hướng (flex) */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #333;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    nav a:hover {
+      background-color: #4CAF50;
+      border-radius: 5px;
+    }
+
+    /* Bố cục chính */
+    main {
+      padding: 20px;
+    }
+
+    /* Lưới hình ảnh (grid) */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border: 3px solid #ddd;
+      padding: 5px;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    /* Hiệu ứng hover */
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* nth-child – áp dụng cho từng ảnh */
+    .gallery img:nth-child(odd) {
+      border-color: #4CAF50;
+    }
+    .gallery img:nth-child(even) {
+      border-color: #2196F3;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background-color: #f2f2f2;
+      padding: 10px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Chuyển đến nội dung chính</a>
+
+  <header>
+    <h1 style="text-align:center;">Trang Web Mẫu – CSS3 Project</h1>
+    <nav>
+      <a href="#">Trang chủ</a>
+      <a href="#">Giới thiệu</a>
+      <a href="#">Thư viện ảnh</a>
+      <a href="#">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h2>Chào mừng đến với trang web của tôi!</h2>
+    <p>Đây là trang web được xây dựng trong dự án cuối kỳ của khóa học “Giới thiệu về CSS3” do Đại học Michigan cung cấp trên Coursera.</p>
+
+    <section class="gallery">
+      <img src="https://picsum.photos/id/1011/400/300" alt="Ảnh phong cảnh 1">
+      <img src="https://picsum.photos/id/1015/400/300" alt="Ảnh phong cảnh 2">
+      <img src="https://picsum.photos/id/1016/400/300" alt="Ảnh phong cảnh 3">
+      <img src="https://picsum.photos/id/1020/400/300" alt="Ảnh phong cảnh 4">
+      <img src="https://picsum.photos/id/1024/400/300" alt="Ảnh phong cảnh 5">
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Nguyễn Kim Tiến – Dự án CSS3 Coursera<br>
+    Kiểm tra hợp lệ tại <a href="https://validator.w3.org/" target="_blank">W3C Validator</a> và <a href="https://wave.webaim.org/" target="_blank">WAVE</a>.
+  </footer>
+
+</body>
+</html>
